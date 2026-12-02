@@ -1,4 +1,5 @@
 const playPauseButton = document.getElementById("play-pause-button");
+const resetButton = document.getElementById("reset-button");
 const timeDisplay = document.getElementById("time-display");
 
 let counter = 0;
@@ -17,4 +18,11 @@ playPauseButton.addEventListener("click", () => {
     }
     clearInterval(counterInterval);
     isRunning = false;
+});
+
+resetButton.addEventListener("click", () => {
+    clearInterval(counterInterval);
+    isRunning = false;
+    counter = 0;
+    timeDisplay.textContent = `00:00.0`;
 });

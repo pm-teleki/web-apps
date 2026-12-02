@@ -60,11 +60,11 @@ path {
                 :root,
                 :host {
                     --font-sans:
-                        ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
-                        "Segoe UI Symbol", "Noto Color Emoji";
+                        ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+                        "Noto Color Emoji";
                     --font-mono:
-                        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
-                        "Courier New", monospace;
+                        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+                        monospace;
                     --color-gray-100: oklch(96.7% 0.003 264.542);
                     --color-gray-200: oklch(92.8% 0.006 264.531);
                     --spacing: 0.25rem;
@@ -248,8 +248,7 @@ path {
                 ::placeholder {
                     opacity: 1;
                 }
-                @supports (not ((-webkit-appearance: -apple-pay-button))) or
-                    (contain-intrinsic-size: 1px) {
+                @supports (not ((-webkit-appearance: -apple-pay-button))) or (contain-intrinsic-size: 1px) {
                     ::placeholder {
                         color: currentColor;
                     }
@@ -397,15 +396,12 @@ path {
                 .shadow-2xl {
                     --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, #00000040);
                     box-shadow:
-                        var(--tw-inset-shadow), var(--tw-inset-ring-shadow),
-                        var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+                        var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow),
+                        var(--tw-ring-shadow), var(--tw-shadow);
                 }
                 .transition-transform {
                     transition-property: transform, translate, scale, rotate;
-                    transition-timing-function: var(
-                        --tw-ease,
-                        var(--default-transition-timing-function)
-                    );
+                    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
                     transition-duration: var(--tw-duration, var(--default-transition-duration));
                 }
                 @media (hover: hover) {
